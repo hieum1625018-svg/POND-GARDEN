@@ -1,0 +1,5 @@
+Pond Garden Grade 5 cartoon films
+
+Storyboards, diagrams and animation were produced for Pond Garden. Rendered pictograms use the Noto Color Emoji font from the Noto Emoji project, copyright Google and contributors, SIL Open Font License 1.1. https://github.com/googlefonts/noto-emoji
+
+Existing Pond Garden narration accompanies the first two chapters of Units 2 onward. Additional English narration was generated offline with Flite.
